@@ -10,6 +10,12 @@
  "truncated_at_2048": 26,
  "valid_accuracy": 0.0,
  "benchmark_score": null,
- "status": "BLOCKED_CREDIT",
- "note": "Not an ARC-AGI benchmark score: 82 tasks never ran, 34 answers were unparseable, and only 34 answers were valid."
+ "status": "BLOCKED_CREDIT_HARNESS_CORRECTED",
+ "note": "Not a full benchmark. 29/34 parseable answers were exact; 29/150 attempted is a lower bound, counting all 116 non-parseable/credit-blocked tasks as wrong.",
+ "run_recorded_correct": 0,
+ "rescored_exact_parseable": 29,
+ "parseable_accuracy": 0.852941,
+ "lower_bound_attempted": 0.193333,
+ "lower_bound_answered": 0.426471,
+ "scoring_bug": "run.py compared len(prediction) (grid rows) with len(test) (test pairs); every grid with more than one row was scored wrong"
 }
