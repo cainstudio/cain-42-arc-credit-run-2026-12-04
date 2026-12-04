@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.arc.credit_run.result.v1",
+ "attempted": 150,
+ "answered": 68,
+ "parseable": 34,
+ "correct": 0,
+ "credit_blocked": 82,
+ "spend_usd": 1.611858,
+ "cap_usd": 3.0,
+ "truncated_at_2048": 26,
+ "valid_accuracy": 0.0,
+ "benchmark_score": null,
+ "status": "BLOCKED_CREDIT",
+ "note": "Not an ARC-AGI benchmark score: 82 tasks never ran, 34 answers were unparseable, and only 34 answers were valid."
+}

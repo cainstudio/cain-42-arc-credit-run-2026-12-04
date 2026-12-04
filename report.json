@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.frontier.arc1.report.v1",
+ "model": "claude-sonnet-5-5",
+ "n": 150,
+ "total": 400,
+ "solved": 0,
+ "accuracy": 0.0,
+ "spend_usd": 1.611858,
+ "cap_usd": 3.0,
+ "status": "SUBSET",
+ "stopped": null,
+ "dry_run": false,
+ "prompt_sha256": "a0d62e2cbe09567a97f2fd528a8533d4a002704c9580852141567be9531205ba",
+ "temperature": null,
+ "governed": false,
+ "simulated": false,
+ "limit": 0,
+ "subset": 150,
+ "subset_rule": "sha256(task_id) ascending"
+}

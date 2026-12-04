@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.frontier.freeze.v1",
+ "model": "claude-sonnet-5-5",
+ "temperature": null,
+ "temperature_sent": false,
+ "max_tokens": 2048,
+ "input_price_per_mtok": 2.0,
+ "output_price_per_mtok": 10.0,
+ "cap_usd": 3.0,
+ "prompt_sha256": "a0d62e2cbe09567a97f2fd528a8533d4a002704c9580852141567be9531205ba",
+ "dataset_sha256": "41d34778e944fe3a6e8192a6b3777d0c78818839b4fb6db98526f129781b2c58"
+}
