@@ -10,10 +10,8 @@ def main():
     if len(answered)!=68: f.append("answered")
     if len(parsed)!=34: f.append("parsed")
     if sum(r["correct"] for r in rows)!=0: f.append("run-recorded correct must be the buggy 0")
-    import zipfile
-    with zipfile.ZipFile('/root/cain-studio-platform/data/frontier_benchmarks/arc_agi_1_master.zip') as z:
-        tasks={Path(n).stem:json.loads(z.read(n)) for n in z.namelist() if '/evaluation/' in n and n.endswith('.json')}
-    exact=sum(1 for r in rows if r["prediction"] is not None and r["prediction"]==tasks[r["task_id"]]["test"][0]["output"])
+    expected=json.loads((H/"ARC_EXPECTED.json").read_text())["expected"]
+    exact=sum(1 for r in rows if r["prediction"] is not None and r["prediction"]==expected[r["task_id"]])
     if exact!=29: f.append(f"rescored exact {exact}")
     if sum(1 for r in rows if r["error"] and "credit balance" in r["error"].lower())!=82: f.append("credit errors")
     if abs(sum(r["cost_usd"] for r in rows)-1.6119)>0.001: f.append("spend")
